@@ -8,6 +8,9 @@ import { Component, Input } from '@angular/core';
 })
 export class ChildComponent {
   @Input() name!: string;
+  constructor() {
+    console.log('constructor called. Name is ' + this.name);
+  }
   ngOnInit() {
     console.log('ngOnInit called. name is', this.name);
   }
