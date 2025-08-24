@@ -1,0 +1,12 @@
+<br /><app-ng-after-content-init-child class="message-style">
+    <p #childMessage>Hi This is the parent sending data to child, Hopefully he will receive it</p>
+
+    <ul #tabs>
+        <li>Akshat Dwivedi 1</li>
+        <li>Akshat Dwivedi 2</li>
+        <li>Akshat Dwivedi 3</li>
+    </ul>
+
+    <p #mes>{{message}}</p>
+    <button (click)="changeMessage()">Change Initial Mesaage</button>
+</app-ng-after-content-init-child>
